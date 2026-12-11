@@ -1,6 +1,6 @@
 # Data-center permit activity
 
-**208 candidate permits** from 2022-09-19 to 2026-12-08
+**208 candidate permits** from 2022-09-19 to 2026-12-09
 
 Confidence: confirmed 152, probable 56
 
