@@ -1,17 +1,17 @@
 # Data-center permit activity
 
-**208 candidate permits** from 2022-09-19 to 2026-12-09
+**209 candidate permits** from 2022-09-19 to 2026-12-09
 
-Confidence: confirmed 152, probable 56
+Confidence: confirmed 153, probable 56
 
-Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 67, power_infrastructure 18
+Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 68, power_infrastructure 18
 
 ## Markets
 
 | Market | Growth permits | Total | Valuation | Confirmed | Operators |
 |---|---:|---:|---:|---:|---|
 | Mesa, AZ | 16 | 39 | $1.89B | 36 | CyrusOne, EdgeConneX |
-| Texas, TX | 7 | 25 | $838.1M | 19 | Aligned Data Centers, CyrusOne, DataBank |
+| Texas, TX | 7 | 26 | $838.2M | 20 | Aligned Data Centers, CyrusOne, DataBank |
 | Chicago, IL | 7 | 52 | $386.4M | 36 | — |
 | Austin, TX | 7 | 65 | $2.1M | 37 | — |
 | New York City, NY | 4 | 13 | $22.8M | 13 | — |
@@ -24,6 +24,7 @@ Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 67, powe
 | Market | Quarter | Permits | Prior | Change | % |
 |---|---|---:|---:|---:|---:|
 | NY | 2026-Q4 | 2 | 0 | +2 | new |
+| TX | 2026-Q4 | 2 | 1 | +1 | +100% |
 | IL | 2026-Q4 | 0 | 3 | -3 | -100% |
 
 ## Operators
