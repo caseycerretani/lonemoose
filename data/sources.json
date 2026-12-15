@@ -2435,6 +2435,38 @@
       "verified": true
     },
     {
+      "source_id": "socrata:internal-sandiegocounty.data.socrata.com:red2-qccu",
+      "connector": "socrata",
+      "endpoint": "https://internal-sandiegocounty.data.socrata.com/resource/red2-qccu.json",
+      "jurisdiction": "San Diego County",
+      "state": "CA",
+      "field_map": {
+        "issued_date": "issued_date",
+        "square_feet": "floor_area",
+        "valuation": "valuation",
+        "address": "full_address",
+        "city": "city",
+        "contractor": "contractor_name",
+        "permit_number": "record_id",
+        "permit_type": "record_type",
+        "status": "record_status",
+        "zipcode": "zip_code",
+        "work_class": "record_subtype",
+        "owner": "homeowner_biz_owner_relief",
+        "applied_date": "open_date"
+      },
+      "text_fields": [
+        "contractor_name",
+        "record_type",
+        "record_subtype"
+      ],
+      "address_parts": [],
+      "date_field": "issued_date",
+      "notes": "Building Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:internal-sandiegocounty.data.socrata.com:x4nm-bcxc",
       "connector": "socrata",
       "endpoint": "https://internal-sandiegocounty.data.socrata.com/resource/x4nm-bcxc.json",
