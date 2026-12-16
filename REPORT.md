@@ -1,10 +1,10 @@
 # Data-center permit activity
 
-**209 candidate permits** from 2022-09-19 to 2026-12-09
+**210 candidate permits** from 2022-09-19 to 2026-12-14
 
-Confidence: confirmed 153, probable 56
+Confidence: confirmed 154, probable 56
 
-Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 68, power_infrastructure 18
+Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 68, power_infrastructure 19
 
 ## Markets
 
@@ -17,7 +17,7 @@ Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 68, powe
 | New York City, NY | 4 | 13 | $22.8M | 13 | — |
 | Los Angeles, CA | 3 | 5 | $10.1M | 4 | — |
 | Williamson County, TX | 0 | 8 | — | 6 | — |
-| Montgomery County, MD | 0 | 1 | — | 1 | — |
+| Montgomery County, MD | 0 | 2 | — | 2 | — |
 
 ## Momentum (latest quarter vs prior)
 
