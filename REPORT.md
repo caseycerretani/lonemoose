@@ -24,7 +24,7 @@ Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 68, powe
 | Market | Quarter | Permits | Prior | Change | % |
 |---|---|---:|---:|---:|---:|
 | NY | 2026-Q4 | 2 | 0 | +2 | new |
-| TX | 2026-Q4 | 2 | 1 | +1 | +100% |
+| TX | 2026-Q4 | 3 | 1 | +2 | +200% |
 | IL | 2026-Q4 | 0 | 3 | -3 | -100% |
 
 ## Operators
