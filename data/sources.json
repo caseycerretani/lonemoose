@@ -1143,6 +1143,29 @@
       "verified": true
     },
     {
+      "source_id": "socrata:celebratingcities.data.socrata.com:awnf-w2qt",
+      "connector": "socrata",
+      "endpoint": "https://celebratingcities.data.socrata.com/resource/awnf-w2qt.json",
+      "jurisdiction": "Celebratingcities",
+      "state": null,
+      "field_map": {
+        "issued_date": "issuedate",
+        "description": "description",
+        "permit_type": "type",
+        "valuation": "amount"
+      },
+      "text_fields": [
+        "description",
+        "type",
+        "usedescription"
+      ],
+      "address_parts": [],
+      "date_field": "issuedate",
+      "notes": "Permit Activity",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:celebratingcities.data.socrata.com:kxsj-ds6t",
       "connector": "socrata",
       "endpoint": "https://celebratingcities.data.socrata.com/resource/kxsj-ds6t.json",
@@ -1171,6 +1194,28 @@
       "address_parts": [],
       "date_field": "issuedate",
       "notes": "Construction Permits Via DDOT TOPs",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:celebratingcities.data.socrata.com:ydrm-52a5",
+      "connector": "socrata",
+      "endpoint": "https://celebratingcities.data.socrata.com/resource/ydrm-52a5.json",
+      "jurisdiction": "Celebratingcities",
+      "state": null,
+      "field_map": {
+        "description": "permitdescription",
+        "permit_number": "permitnum",
+        "final_date": "dateexpire",
+        "issued_date": "dateissue",
+        "address": "propertyaddress"
+      },
+      "text_fields": [
+        "permitdescription"
+      ],
+      "address_parts": [],
+      "date_field": "dateissue",
+      "notes": "Housing Permits",
       "record_count": null,
       "verified": true
     },
@@ -1253,6 +1298,27 @@
       "verified": true
     },
     {
+      "source_id": "socrata:citydata.mesaaz.gov:fhtq-vpmm",
+      "connector": "socrata",
+      "endpoint": "https://citydata.mesaaz.gov/resource/fhtq-vpmm.json",
+      "jurisdiction": "Mesa",
+      "state": "AZ",
+      "field_map": {
+        "permit_number": "record_id",
+        "permit_type": "record_type",
+        "status": "record_status",
+        "applied_date": "record_open_date"
+      },
+      "text_fields": [
+        "record_type"
+      ],
+      "address_parts": [],
+      "date_field": "record_open_date",
+      "notes": "Turn Around Time - Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:coa-internal.demo.socrata.com:iax2-uguz",
       "connector": "socrata",
       "endpoint": "https://coa-internal.demo.socrata.com/resource/iax2-uguz.json",
@@ -1319,6 +1385,26 @@
       "verified": true
     },
     {
+      "source_id": "socrata:corstat.coronaca.gov:bzvz-cu4n",
+      "connector": "socrata",
+      "endpoint": "https://corstat.coronaca.gov/resource/bzvz-cu4n.json",
+      "jurisdiction": "Corona",
+      "state": "CA",
+      "field_map": {
+        "issued_date": "issued",
+        "permit_number": "permit_no",
+        "permit_type": "type"
+      },
+      "text_fields": [
+        "type"
+      ],
+      "address_parts": [],
+      "date_field": "issued",
+      "notes": "CorStat - Commercial Building Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:cos-data.seattle.gov:76t5-zqzr",
       "connector": "socrata",
       "endpoint": "https://cos-data.seattle.gov/resource/76t5-zqzr.json",
@@ -1349,6 +1435,74 @@
       "address_parts": [],
       "date_field": "issueddate",
       "notes": "Building Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:cos-data.seattle.gov:c4tj-daue",
+      "connector": "socrata",
+      "endpoint": "https://cos-data.seattle.gov/resource/c4tj-daue.json",
+      "jurisdiction": "Seattle",
+      "state": "WA",
+      "field_map": {
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "address": "originaladdress1",
+        "city": "originalcity",
+        "description": "description",
+        "permit_number": "permitnum",
+        "permit_type": "permitclass",
+        "status": "statuscurrent",
+        "zipcode": "originalzip",
+        "applied_date": "applieddate",
+        "final_date": "completeddate",
+        "issued_date": "issueddate",
+        "valuation": "estprojectcost",
+        "contractor": "contractorcompanyname"
+      },
+      "text_fields": [
+        "description",
+        "permitclass",
+        "contractorcompanyname",
+        "permitclassmapped"
+      ],
+      "address_parts": [],
+      "date_field": "issueddate",
+      "notes": "Electrical Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:cos-data.seattle.gov:c87v-5hwh",
+      "connector": "socrata",
+      "endpoint": "https://cos-data.seattle.gov/resource/c87v-5hwh.json",
+      "jurisdiction": "Seattle",
+      "state": "WA",
+      "field_map": {
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "address": "originaladdress1",
+        "city": "originalcity",
+        "description": "description",
+        "permit_number": "permitnum",
+        "permit_type": "permitclass",
+        "status": "statuscurrent",
+        "zipcode": "originalzip",
+        "applied_date": "applieddate",
+        "final_date": "completeddate",
+        "issued_date": "issueddate",
+        "contractor": "contractorcompanyname",
+        "valuation": "estprojectcost"
+      },
+      "text_fields": [
+        "description",
+        "permitclass",
+        "permittype",
+        "contractorcompanyname"
+      ],
+      "address_parts": [],
+      "date_field": "issueddate",
+      "notes": "Trade Permits",
       "record_count": null,
       "verified": true
     },
@@ -1484,6 +1638,39 @@
       "verified": true
     },
     {
+      "source_id": "socrata:data.cambridgema.gov:cmy2-saf4",
+      "connector": "socrata",
+      "endpoint": "https://data.cambridgema.gov/resource/cmy2-saf4.json",
+      "jurisdiction": "Cambridge",
+      "state": "MA",
+      "field_map": {
+        "final_date": "expiration_date",
+        "issued_date": "issue_date",
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "address": "full_address",
+        "applicant": "applicant_name",
+        "description": "description",
+        "permit_type": "permit_type",
+        "status": "status",
+        "work_class": "occupancy_type",
+        "applied_date": "applicant_submit_date",
+        "valuation": "estimated_job_cost",
+        "contractor": "business_name"
+      },
+      "text_fields": [
+        "applicant_name",
+        "description",
+        "occupancy_type",
+        "permit_type"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Sheet Metal Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:data.cambridgema.gov:ddej-349p",
       "connector": "socrata",
       "endpoint": "https://data.cambridgema.gov/resource/ddej-349p.json",
@@ -1511,6 +1698,36 @@
       "address_parts": [],
       "date_field": "issue_date",
       "notes": "Siding - Building Permit",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.cambridgema.gov:hvtc-3ab9",
+      "connector": "socrata",
+      "endpoint": "https://data.cambridgema.gov/resource/hvtc-3ab9.json",
+      "jurisdiction": "Cambridge",
+      "state": "MA",
+      "field_map": {
+        "issued_date": "issue_date",
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "valuation": "estimated_value",
+        "address": "full_address",
+        "applicant": "applicant_name",
+        "description": "description",
+        "permit_type": "permit_type",
+        "status": "status",
+        "applied_date": "applicant_submit_date"
+      },
+      "text_fields": [
+        "applicant_name",
+        "description",
+        "permit_type",
+        "proposed_work_description"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Electrical Permits",
       "record_count": null,
       "verified": true
     },
@@ -1548,6 +1765,35 @@
       "verified": true
     },
     {
+      "source_id": "socrata:data.cambridgema.gov:wa95-5fg7",
+      "connector": "socrata",
+      "endpoint": "https://data.cambridgema.gov/resource/wa95-5fg7.json",
+      "jurisdiction": "Cambridge",
+      "state": "MA",
+      "field_map": {
+        "issued_date": "issue_date",
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "address": "fulladdress",
+        "description": "description",
+        "permit_type": "permit_type",
+        "status": "status",
+        "applied_date": "applicant_submit_date",
+        "applicant": "applicant_company"
+      },
+      "text_fields": [
+        "description",
+        "permit_type",
+        "applicant_company",
+        "type_of_parking"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Other Street Occupancy Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:data.cincinnati-oh.gov:uhjb-xac9",
       "connector": "socrata",
       "endpoint": "https://data.cincinnati-oh.gov/resource/uhjb-xac9.json",
@@ -1580,6 +1826,36 @@
       "address_parts": [],
       "date_field": "issueddate",
       "notes": "Cincinnati Building Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.cityofchicago.org:ir7v-8mc8",
+      "connector": "socrata",
+      "endpoint": "https://data.cityofchicago.org/resource/ir7v-8mc8.json",
+      "jurisdiction": "Chicago",
+      "state": "IL",
+      "field_map": {
+        "final_date": "expiration_date",
+        "issued_date": "issue_date",
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "address": "address",
+        "applicant": "applicant",
+        "permit_type": "application_type",
+        "status": "status",
+        "permit_number": "application_id",
+        "work_class": "application_subtype"
+      },
+      "text_fields": [
+        "applicant",
+        "application_type",
+        "application_subtype",
+        "street_type"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "DOE Environmental Permits",
       "record_count": null,
       "verified": true
     },
@@ -1693,6 +1969,78 @@
       "verified": true
     },
     {
+      "source_id": "socrata:data.cityofnewyork.us:dm9a-ab7w",
+      "connector": "socrata",
+      "endpoint": "https://data.cityofnewyork.us/resource/dm9a-ab7w.json",
+      "jurisdiction": "New York City",
+      "state": "NY",
+      "field_map": {
+        "final_date": "completion_date",
+        "issued_date": "permit_issued_date",
+        "city": "city",
+        "contractor": "firm_name",
+        "description": "job_description",
+        "zipcode": "zip",
+        "applicant": "applicant_first_name",
+        "owner": "auth_rep_owner_relation",
+        "status": "filing_status",
+        "address": "firm_address",
+        "work_class": "building_use_type",
+        "latitude": "gis_latitude",
+        "longitude": "gis_longitude",
+        "permit_type": "filing_type"
+      },
+      "text_fields": [
+        "firm_name",
+        "job_description",
+        "applicant_first_name",
+        "applicant_last_name"
+      ],
+      "address_parts": [
+        "house_number",
+        "street_name"
+      ],
+      "date_field": "permit_issued_date",
+      "notes": "DOB NOW: Electrical Permit Applications",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.cityofnewyork.us:kfp4-dz4h",
+      "connector": "socrata",
+      "endpoint": "https://data.cityofnewyork.us/resource/kfp4-dz4h.json",
+      "jurisdiction": "New York City",
+      "state": "NY",
+      "field_map": {
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "valuation": "estimated_cost",
+        "applicant": "applicant_businessname",
+        "owner": "owner_businessname",
+        "zipcode": "zip",
+        "final_date": "disability_expirationdate",
+        "permit_number": "electrical_permit_number",
+        "status": "filing_status",
+        "description": "descriptionofwork",
+        "address": "designprofessional_address",
+        "permit_type": "building_type"
+      },
+      "text_fields": [
+        "applicant_businessname",
+        "owner_businessname",
+        "applicant_firstname",
+        "applicant_lastname"
+      ],
+      "address_parts": [
+        "house_number",
+        "street_name"
+      ],
+      "date_field": null,
+      "notes": "DOB NOW: Build Elevator Permit Applications",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:data.cityofnewyork.us:rbx6-tga4",
       "connector": "socrata",
       "endpoint": "https://data.cityofnewyork.us/resource/rbx6-tga4.json",
@@ -1780,6 +2128,192 @@
       "verified": true
     },
     {
+      "source_id": "socrata:data.lacity.org:3f9m-afei",
+      "connector": "socrata",
+      "endpoint": "https://data.lacity.org/resource/3f9m-afei.json",
+      "jurisdiction": "Los Angeles",
+      "state": "CA",
+      "field_map": {
+        "issued_date": "issue_date",
+        "valuation": "valuation",
+        "applicant": "applicant_business_name",
+        "description": "work_description",
+        "permit_type": "permit_category",
+        "work_class": "permit_sub_type",
+        "zipcode": "zip_code",
+        "final_date": "license_expiration_date",
+        "contractor": "contractors_business_name",
+        "status": "latest_status",
+        "square_feet": "floor_area_l_a_building_code_definition",
+        "address": "address_fraction_end"
+      },
+      "text_fields": [
+        "applicant_business_name",
+        "permit_category",
+        "permit_sub_type",
+        "permit_type"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Building and Safety Certificate of Occupancy",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.lacity.org:5m3t-xjex",
+      "connector": "socrata",
+      "endpoint": "https://data.lacity.org/resource/5m3t-xjex.json",
+      "jurisdiction": "Los Angeles",
+      "state": "CA",
+      "field_map": {
+        "applied_date": "submitted_date",
+        "issued_date": "issue_date",
+        "latitude": "lat",
+        "longitude": "lon",
+        "description": "work_desc",
+        "permit_type": "permit_type",
+        "status": "status_desc",
+        "work_class": "permit_sub_type",
+        "zipcode": "zip_code",
+        "address": "primary_address"
+      },
+      "text_fields": [
+        "permit_sub_type",
+        "permit_type",
+        "work_desc",
+        "type_lat_lon"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Building and Safety - Mechanical Permits Issued Between 2010 and 2019 (N)",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.lacity.org:67is-svtd",
+      "connector": "socrata",
+      "endpoint": "https://data.lacity.org/resource/67is-svtd.json",
+      "jurisdiction": "Los Angeles",
+      "state": "CA",
+      "field_map": {
+        "applied_date": "submitted_date",
+        "issued_date": "issue_date",
+        "latitude": "lat",
+        "longitude": "lon",
+        "description": "work_desc",
+        "permit_type": "permit_type",
+        "status": "status_desc",
+        "work_class": "permit_sub_type",
+        "zipcode": "zip_code",
+        "address": "primary_address"
+      },
+      "text_fields": [
+        "permit_sub_type",
+        "permit_type",
+        "work_desc",
+        "type_lat_lon"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Building and Safety - Mechanical Permits Issued from 2020 to Present (N)",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.lacity.org:dyxf-7hc4",
+      "connector": "socrata",
+      "endpoint": "https://data.lacity.org/resource/dyxf-7hc4.json",
+      "jurisdiction": "Los Angeles",
+      "state": "CA",
+      "field_map": {
+        "applied_date": "submitted_date",
+        "issued_date": "issue_date",
+        "latitude": "lat",
+        "longitude": "lon",
+        "description": "work_desc",
+        "permit_type": "permit_type",
+        "status": "status_desc",
+        "work_class": "permit_sub_type",
+        "zipcode": "zip_code",
+        "square_feet": "square_footage",
+        "valuation": "valuation",
+        "address": "primary_address"
+      },
+      "text_fields": [
+        "permit_sub_type",
+        "permit_type",
+        "work_desc",
+        "type_lat_lon"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Building and Safety - Building Permits Issued Between 2010 and 2019 (N)",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.lacity.org:e67z-kt2n",
+      "connector": "socrata",
+      "endpoint": "https://data.lacity.org/resource/e67z-kt2n.json",
+      "jurisdiction": "Los Angeles",
+      "state": "CA",
+      "field_map": {
+        "applied_date": "submitted_date",
+        "issued_date": "issue_date",
+        "latitude": "lat",
+        "longitude": "lon",
+        "description": "work_desc",
+        "permit_type": "permit_type",
+        "status": "status_desc",
+        "work_class": "permit_sub_type",
+        "zipcode": "zip_code",
+        "square_feet": "square_footage",
+        "valuation": "valuation",
+        "address": "primary_address"
+      },
+      "text_fields": [
+        "permit_sub_type",
+        "permit_type",
+        "work_desc",
+        "type_lat_lon"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Building and Safety - Building Permits Issued Before 2010 (N)",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.lacity.org:h8me-eag6",
+      "connector": "socrata",
+      "endpoint": "https://data.lacity.org/resource/h8me-eag6.json",
+      "jurisdiction": "Los Angeles",
+      "state": "CA",
+      "field_map": {
+        "applied_date": "submitted_date",
+        "issued_date": "issue_date",
+        "latitude": "lat",
+        "longitude": "lon",
+        "description": "work_desc",
+        "permit_type": "permit_type",
+        "status": "status_desc",
+        "work_class": "permit_sub_type",
+        "zipcode": "zip_code",
+        "address": "primary_address"
+      },
+      "text_fields": [
+        "permit_sub_type",
+        "permit_type",
+        "work_desc",
+        "type_lat_lon"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Building and Safety - Electrical Permits Issued Before 2010 (N)",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:data.lacity.org:j7mw-thyc",
       "connector": "socrata",
       "endpoint": "https://data.lacity.org/resource/j7mw-thyc.json",
@@ -1799,6 +2333,36 @@
       "address_parts": [],
       "date_field": "permitissuedate",
       "notes": "Bureau of Engineering Permit Information",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.lacity.org:mcip-sa6g",
+      "connector": "socrata",
+      "endpoint": "https://data.lacity.org/resource/mcip-sa6g.json",
+      "jurisdiction": "Los Angeles",
+      "state": "CA",
+      "field_map": {
+        "applied_date": "submitted_date",
+        "issued_date": "issue_date",
+        "latitude": "lat",
+        "longitude": "lon",
+        "description": "work_desc",
+        "permit_type": "permit_type",
+        "status": "status_desc",
+        "work_class": "permit_sub_type",
+        "zipcode": "zip_code",
+        "address": "primary_address"
+      },
+      "text_fields": [
+        "permit_sub_type",
+        "permit_type",
+        "work_desc",
+        "type_lat_lon"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Building and Safety - Mechanical Permits Issued Before 2010 (N)",
       "record_count": null,
       "verified": true
     },
@@ -1835,6 +2399,66 @@
       "verified": true
     },
     {
+      "source_id": "socrata:data.lacity.org:yaaf-cyfa",
+      "connector": "socrata",
+      "endpoint": "https://data.lacity.org/resource/yaaf-cyfa.json",
+      "jurisdiction": "Los Angeles",
+      "state": "CA",
+      "field_map": {
+        "applied_date": "submitted_date",
+        "issued_date": "issue_date",
+        "latitude": "lat",
+        "longitude": "lon",
+        "description": "work_desc",
+        "permit_type": "permit_type",
+        "status": "status_desc",
+        "work_class": "permit_sub_type",
+        "zipcode": "zip_code",
+        "address": "primary_address"
+      },
+      "text_fields": [
+        "permit_sub_type",
+        "permit_type",
+        "work_desc",
+        "type_lat_lon"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Building and Safety - Electrical Permits Issued Between 2010 and 2019 (N)",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.lacity.org:ysqd-apz7",
+      "connector": "socrata",
+      "endpoint": "https://data.lacity.org/resource/ysqd-apz7.json",
+      "jurisdiction": "Los Angeles",
+      "state": "CA",
+      "field_map": {
+        "applied_date": "submitted_date",
+        "issued_date": "issue_date",
+        "latitude": "lat",
+        "longitude": "lon",
+        "description": "work_desc",
+        "permit_type": "permit_type",
+        "status": "status_desc",
+        "work_class": "permit_sub_type",
+        "zipcode": "zip_code",
+        "address": "primary_address"
+      },
+      "text_fields": [
+        "permit_sub_type",
+        "permit_type",
+        "work_desc",
+        "type_lat_lon"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Building and Safety - Electrical Permits Issued from 2020 to Present (N)",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:data.marincounty.gov:mkbn-caye",
       "connector": "socrata",
       "endpoint": "https://data.marincounty.gov/resource/mkbn-caye.json",
@@ -1862,6 +2486,153 @@
       "address_parts": [],
       "date_field": "issued_date",
       "notes": "Building Permit",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.montgomerycountymd.gov:7ate-xrxm",
+      "connector": "socrata",
+      "endpoint": "https://data.montgomerycountymd.gov/resource/7ate-xrxm.json",
+      "jurisdiction": "Montgomery County",
+      "state": "MD",
+      "field_map": {
+        "issued_date": "issueddate",
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "square_feet": "buildingarea",
+        "valuation": "declaredvaluation",
+        "city": "city",
+        "description": "description",
+        "permit_number": "permitno",
+        "permit_type": "applicationtype",
+        "status": "status",
+        "work_class": "worktype",
+        "zipcode": "zip"
+      },
+      "text_fields": [
+        "applicationtype",
+        "description",
+        "worktype"
+      ],
+      "address_parts": [],
+      "date_field": "issueddate",
+      "notes": "Construction Activities of Commercial Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.montgomerycountymd.gov:drdm-p89i",
+      "connector": "socrata",
+      "endpoint": "https://data.montgomerycountymd.gov/resource/drdm-p89i.json",
+      "jurisdiction": "Montgomery County",
+      "state": "MD",
+      "field_map": {
+        "final_date": "finaleddate",
+        "issued_date": "issueddate",
+        "square_feet": "buildingarea",
+        "valuation": "declaredvaluation",
+        "city": "city",
+        "description": "description",
+        "permit_number": "permitno",
+        "permit_type": "worktype",
+        "zipcode": "zip"
+      },
+      "text_fields": [
+        "description",
+        "worktype"
+      ],
+      "address_parts": [],
+      "date_field": "issueddate",
+      "notes": "Commercial Fast Track Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.montgomerycountymd.gov:ha72-8evs",
+      "connector": "socrata",
+      "endpoint": "https://data.montgomerycountymd.gov/resource/ha72-8evs.json",
+      "jurisdiction": "Montgomery County",
+      "state": "MD",
+      "field_map": {
+        "issued_date": "issueddate",
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "city": "city",
+        "description": "description",
+        "permit_number": "permitno",
+        "permit_type": "applicationtype",
+        "status": "status",
+        "work_class": "worktype",
+        "zipcode": "zip"
+      },
+      "text_fields": [
+        "applicationtype",
+        "description",
+        "worktype"
+      ],
+      "address_parts": [],
+      "date_field": "issueddate",
+      "notes": "Construction Activities of open (Issued, not final) Commercial Demolition Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.montgomerycountymd.gov:i26v-w6bd",
+      "connector": "socrata",
+      "endpoint": "https://data.montgomerycountymd.gov/resource/i26v-w6bd.json",
+      "jurisdiction": "Montgomery County",
+      "state": "MD",
+      "field_map": {
+        "final_date": "finaleddate",
+        "issued_date": "issueddate",
+        "square_feet": "buildingarea",
+        "valuation": "declaredvaluation",
+        "city": "city",
+        "description": "description",
+        "permit_number": "permitno",
+        "permit_type": "applicationtype",
+        "status": "status",
+        "work_class": "worktype",
+        "zipcode": "zip"
+      },
+      "text_fields": [
+        "applicationtype",
+        "description",
+        "worktype"
+      ],
+      "address_parts": [],
+      "date_field": "issueddate",
+      "notes": "Commercial Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.montgomerycountymd.gov:m88u-pqki",
+      "connector": "socrata",
+      "endpoint": "https://data.montgomerycountymd.gov/resource/m88u-pqki.json",
+      "jurisdiction": "Montgomery County",
+      "state": "MD",
+      "field_map": {
+        "final_date": "finaleddate",
+        "issued_date": "issueddate",
+        "square_feet": "buildingarea",
+        "valuation": "declaredvaluation",
+        "city": "city",
+        "description": "description",
+        "permit_number": "permitno",
+        "permit_type": "applicationtype",
+        "status": "status",
+        "work_class": "worktype",
+        "zipcode": "zip"
+      },
+      "text_fields": [
+        "applicationtype",
+        "description",
+        "worktype"
+      ],
+      "address_parts": [],
+      "date_field": "issueddate",
+      "notes": "Residential Permit",
       "record_count": null,
       "verified": true
     },
@@ -1912,6 +2683,89 @@
       "address_parts": [],
       "date_field": "issuedate",
       "notes": "Building Permits (2018-present)",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.norfolk.gov:fahm-yuh4",
+      "connector": "socrata",
+      "endpoint": "https://data.norfolk.gov/resource/fahm-yuh4.json",
+      "jurisdiction": "Norfolk",
+      "state": null,
+      "field_map": {
+        "applied_date": "application_date",
+        "final_date": "expiration_date",
+        "issued_date": "issue_date",
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "square_feet": "square_footage",
+        "valuation": "project_cost",
+        "address": "address",
+        "permit_number": "permit_number",
+        "permit_type": "type",
+        "status": "status",
+        "work_class": "construction_type"
+      },
+      "text_fields": [
+        "construction_type",
+        "type",
+        "use_type",
+        "work_type"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.ny.gov:698j-9a6e",
+      "connector": "socrata",
+      "endpoint": "https://data.ny.gov/resource/698j-9a6e.json",
+      "jurisdiction": "Ny",
+      "state": null,
+      "field_map": {
+        "final_date": "expiration_date",
+        "applicant": "applicant_name",
+        "city": "municipality",
+        "permit_number": "permit_number",
+        "permit_type": "permit_type",
+        "description": "description_of_work"
+      },
+      "text_fields": [
+        "applicant_name",
+        "permit_type",
+        "description_of_work"
+      ],
+      "address_parts": [],
+      "date_field": null,
+      "notes": "State Highway Work Permits Issued:  Beginning 2010",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:data.princegeorgescountymd.gov:245r-4wz8",
+      "connector": "socrata",
+      "endpoint": "https://data.princegeorgescountymd.gov/resource/245r-4wz8.json",
+      "jurisdiction": "Princegeorgescountymd",
+      "state": null,
+      "field_map": {
+        "address": "street_address",
+        "city": "city",
+        "permit_number": "permit_number",
+        "permit_type": "application_type",
+        "zipcode": "zip_code",
+        "issued_date": "permit_issued_date",
+        "valuation": "approved_construction_cost"
+      },
+      "text_fields": [
+        "application_type",
+        "case_type",
+        "permit_type"
+      ],
+      "address_parts": [],
+      "date_field": "permit_issued_date",
+      "notes": "Residential, Commercial and Site Road Permits (May 2023 to Present)",
       "record_count": null,
       "verified": true
     },
@@ -2046,6 +2900,33 @@
       "verified": true
     },
     {
+      "source_id": "socrata:datacatalog.cookcountyil.gov:gpmj-6p9q",
+      "connector": "socrata",
+      "endpoint": "https://datacatalog.cookcountyil.gov/resource/gpmj-6p9q.json",
+      "jurisdiction": "Datacatalog Cookcountyil",
+      "state": null,
+      "field_map": {
+        "address": "address",
+        "city": "city",
+        "contractor": "contractor",
+        "status": "permit_status",
+        "zipcode": "zip_code",
+        "permit_number": "permit_number",
+        "final_date": "permit_expired_date",
+        "permit_type": "facility_type"
+      },
+      "text_fields": [
+        "contractor",
+        "facility_type",
+        "project_type"
+      ],
+      "address_parts": [],
+      "date_field": null,
+      "notes": "Asbestos & Demolition Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
       "source_id": "socrata:datahub.austintexas.gov:3syk-w9eu",
       "connector": "socrata",
       "endpoint": "https://datahub.austintexas.gov/resource/3syk-w9eu.json",
@@ -2079,6 +2960,33 @@
       "address_parts": [],
       "date_field": "issue_date",
       "notes": "Issued Construction Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:datahub.austintexas.gov:ac2h-ha3r",
+      "connector": "socrata",
+      "endpoint": "https://datahub.austintexas.gov/resource/ac2h-ha3r.json",
+      "jurisdiction": "Austin",
+      "state": "TX",
+      "field_map": {
+        "issued_date": "issued_date",
+        "latitude": "latitude",
+        "longitude": "longitude",
+        "address": "permit_address",
+        "city": "jurisdiction",
+        "permit_number": "permit_number",
+        "permit_type": "application_type",
+        "status": "permit_status",
+        "final_date": "expires_date"
+      },
+      "text_fields": [
+        "application_type",
+        "permit_class"
+      ],
+      "address_parts": [],
+      "date_field": "issued_date",
+      "notes": "Issued Tree Permits",
       "record_count": null,
       "verified": true
     },
@@ -2147,6 +3055,34 @@
       "address_parts": [],
       "date_field": "dateissued1",
       "notes": "City of Rockford Building Permits",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:illinois-edp.data.socrata.com:dvw9-7wyx",
+      "connector": "socrata",
+      "endpoint": "https://illinois-edp.data.socrata.com/resource/dvw9-7wyx.json",
+      "jurisdiction": "Illinois Edp",
+      "state": "IL",
+      "field_map": {
+        "issued_date": "issue_date",
+        "square_feet": "square_feet",
+        "valuation": "estimated_cost",
+        "address": "address",
+        "applicant": "applicant",
+        "permit_number": "permit_number",
+        "permit_type": "permit_type",
+        "status": "permit_status"
+      },
+      "text_fields": [
+        "applicant",
+        "permit_type",
+        "building_type",
+        "improvement_type"
+      ],
+      "address_parts": [],
+      "date_field": "issue_date",
+      "notes": "City of Urbana: Community Development Permits Issued",
       "record_count": null,
       "verified": true
     },
@@ -2497,6 +3433,27 @@
       "address_parts": [],
       "date_field": "issueddate",
       "notes": "Building Permits 2016",
+      "record_count": null,
+      "verified": true
+    },
+    {
+      "source_id": "socrata:internal.open.piercecountywa.gov:4ze4-rs86",
+      "connector": "socrata",
+      "endpoint": "https://internal.open.piercecountywa.gov/resource/4ze4-rs86.json",
+      "jurisdiction": "Piercecountywa",
+      "state": null,
+      "field_map": {
+        "applied_date": "application_date",
+        "valuation": "valuation",
+        "permit_number": "permit_id",
+        "permit_type": "permit_type"
+      },
+      "text_fields": [
+        "permit_type"
+      ],
+      "address_parts": [],
+      "date_field": "application_date",
+      "notes": "Average Days to Approve Commercial Permits with Annual Average",
       "record_count": null,
       "verified": true
     },

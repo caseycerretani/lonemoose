@@ -1,10 +1,10 @@
 # Data-center permit activity
 
-**210 candidate permits** from 2022-09-19 to 2026-12-14
+**221 candidate permits** from 2022-09-19 to 2026-12-22
 
-Confidence: confirmed 154, probable 56
+Confidence: confirmed 161, probable 60
 
-Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 68, power_infrastructure 19
+Project type: equipment 4, expansion 16, fitout 76, new_build 28, other 74, power_infrastructure 23
 
 ## Markets
 
@@ -15,16 +15,19 @@ Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 68, powe
 | Chicago, IL | 7 | 52 | $386.4M | 36 | — |
 | Austin, TX | 7 | 65 | $2.1M | 37 | — |
 | New York City, NY | 4 | 13 | $22.8M | 13 | — |
-| Los Angeles, CA | 3 | 5 | $10.1M | 4 | — |
+| Los Angeles, CA | 3 | 9 | $10.1M | 7 | — |
+| Seattle, WA | 0 | 5 | $1.3M | 4 | Equinix |
+| Montgomery County, MD | 0 | 4 | $799K | 2 | — |
 | Williamson County, TX | 0 | 8 | — | 6 | — |
-| Montgomery County, MD | 0 | 2 | — | 2 | — |
 
 ## Momentum (latest quarter vs prior)
 
 | Market | Quarter | Permits | Prior | Change | % |
 |---|---|---:|---:|---:|---:|
+| MD | 2026-Q4 | 3 | 0 | +3 | new |
 | NY | 2026-Q4 | 2 | 0 | +2 | new |
 | TX | 2026-Q4 | 3 | 1 | +2 | +200% |
+| CA | 2026-Q4 | 2 | 2 | +0 | +0% |
 | IL | 2026-Q4 | 0 | 3 | -3 | -100% |
 
 ## Operators
@@ -36,6 +39,7 @@ Project type: equipment 3, expansion 16, fitout 76, new_build 28, other 68, powe
 | DataBank | 2 | 0 | $82.1M | 1 |
 | Flexential | 2 | 0 | $20.4M | 1 |
 | EdgeConneX | 1 | 0 | $2K | 1 |
+| Equinix | 1 | 0 | — | 1 |
 
 ## Capacity estimate (heuristic)
 
